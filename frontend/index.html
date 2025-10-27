@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Voice, Our Rights</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="title">Our Voice, Our Rights</h1>
+      <select id="langSelector">
+        <option value="en">English</option>
+        <option value="or">ଓଡ଼ିଆ</option>
+      </select>
+    </header>
+
+    <main>
+      <p id="intro">Select your district to see MGNREGA performance.</p>
+      <select id="districtSelect">
+        <option value="">-- Select District --</option>
+        <option>Khordha</option>
+        <option>Cuttack</option>
+        <option>Puri</option>
+        <option>Balasore</option>
+        <option>Sambalpur</option>
+      </select>
+
+      <button id="fetchBtn">Fetch Data</button>
+
+      <section id="result"></section>
+    </main>
+
+    <footer>
+      <p>Made with ❤️ for Odisha</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
