@@ -1,4 +1,4 @@
-const apiBase = "http://localhost:8080/api";
+const apiBase = "https://our-voice-api.onrender.com/api";
 
 const langMap = {
   en: {
